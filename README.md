@@ -1,4 +1,4 @@
-![portfolio](https://socialify.git.ci/jachvictor/portfolio/image?custom_language=React&description=1&language=1&logo=https%3A%2F%2Fimgur.com%2FwLujc19.png&name=1&owner=1&stargazers=1&theme=Light)
+![portfolio](https://socialify.git.ci/jachvictor/portfolio/image?custom_language=React&description=1&language=1&name=1&owner=1&stargazers=1&theme=Light)
 
 # Chukwu Jachike — Software & Systems Engineering Portfolio
 
