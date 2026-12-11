@@ -28,6 +28,16 @@ export function ContactSection() {
     }
   };
 
+  const handleCopyPhone = async () => {
+    try {
+      await navigator.clipboard.writeText(ENGINEER_PROFILE.phone);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2400);
+    } catch {
+      setCopied(false);
+    }
+  };
+
   const handleSendMessage = async (e: FormEvent) => {
     e.preventDefault();
     if (status === "sending") return;
@@ -108,7 +118,6 @@ export function ContactSection() {
                 <Mail className="h-4 w-4" aria-hidden="true" />
                 <span>Send an email</span>
               </a>
-
               <button
                 type="button"
                 onClick={handleCopyEmail}
@@ -131,6 +140,32 @@ export function ContactSection() {
                       aria-hidden="true"
                     />
                     <span>{ENGINEER_PROFILE.email}</span>
+                  </>
+                )}
+              </button>
+              {/* Phone */}
+              <button
+                type="button"
+                onClick={handleCopyPhone}
+                className="inline-flex min-h-[46px] items-center gap-2.5 border border-white/[0.14] bg-[#080E14] px-5 py-3 font-mono-tech text-xs text-[#E8ECEA] transition-colors hover:border-[#0FD759]/60 hover:text-[#0FD759] whitespace-nowrap shrink-0"
+              >
+                {copied ? (
+                  <>
+                    <Check
+                      className="h-3.5 w-3.5 text-[#0FD759]"
+                      aria-hidden="true"
+                    />
+                    <span className="text-[#0FD759]">
+                      Copied: {ENGINEER_PROFILE.phone}
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <Copy
+                      className="h-3.5 w-3.5 text-[#858C93]"
+                      aria-hidden="true"
+                    />
+                    <span>{ENGINEER_PROFILE.phone}</span>
                   </>
                 )}
               </button>

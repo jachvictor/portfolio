@@ -93,6 +93,8 @@ export const ENGINEER_PROFILE = {
   location: "Nigeria · Remote Worldwide",
   availability: "Open to software engineering & intelligent systems roles",
   email: "chukwujachike175@gmail.com",
+  // phone: "+2347018647050",
+  phone: "+2347018647050",
   githubUrl: "https://github.com/jachvictor",
   linkedinUrl: "https://www.linkedin.com/in/chukwu-jachike-a0751b273",
 };
@@ -512,7 +514,7 @@ export const ENGINEERING_DOMAINS: EngineeringDomain[] = [
   },
 ];
 
-export const ENGINEERING_NODES: [] = [
+export const ENGINEERING_NODES: EngineeringNode[] = [
   {
     id: "TypeScript",
     label: "TypeScript",

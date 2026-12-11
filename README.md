@@ -1,3 +1,5 @@
+![portfolio](https://socialify.git.ci/jachvictor/portfolio/image?custom_language=React&description=1&language=1&logo=https%3A%2F%2Fimgur.com%2FwLujc19.png&name=1&owner=1&stargazers=1&theme=Light)
+
 # Chukwu Jachike — Software & Systems Engineering Portfolio
 
 Personal engineering portfolio showcasing full-stack case studies, architectural trade-offs, system capability maps, research/lab explorations, and direct contact channels.
@@ -7,7 +9,7 @@ Personal engineering portfolio showcasing full-stack case studies, architectural
 
 ---
 
-**Live Demo:** [your-live-url-here](https://your-live-url-here)
+**Live Demo:** [portfolio-9ugf.onrender.com](https://portfolio-9ugf.onrender.com)
 
 ## Tech Stack
 
